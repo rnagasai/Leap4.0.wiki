@@ -8,7 +8,8 @@ I want a software that can predict or calculate the criminality of every person 
 
 so that I can catch the criminals ahead of time based on their criminality factor and admit them to a counsellor to assess if they can be corrected or can be a threat to social order, thereby preventing serious crimes beforehand and decreasing the crime rate due to increase in crime rate in recent years.
 
-***
+
+
 
 **_SCQ Analysis:_**
 
