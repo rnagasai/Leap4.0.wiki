@@ -26,6 +26,7 @@ Challenge(C):
 * Getting detailed personal data of every person and their psych evaluation reports
 * Getting the Data of every past criminal
 * Writing a effective ML Algorithm to calculate Criminality Factor
+* Provide Strong Security so that no hacker can manipulate the data to change the reports
 
 Question(Q):
 
