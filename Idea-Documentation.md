@@ -11,6 +11,11 @@ so that I can catch the criminals ahead of time based on their criminality facto
 
 
 
+
 **_SCQ Analysis:_**
 
 ***
+
+Situation:
+
+
